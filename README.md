@@ -6,14 +6,14 @@ Good morning and welcome to this Master’s Final Project. In this project, we s
 
 - The `CapDec_Proyecto` folder contains the CapDec model, originally published at https://github.com/davidhuji/capdec, along with its associated pre-trained weights. This folder is divided into two subfolders:
 
-+ `CapDec`: Contains the model itself. 
-+ `pesos_capdec`: Contains all the published weights.
+  + `CapDec`: Contains the model itself. 
+  + `pesos_capdec`: Contains all the published weights.
 
 - The `BOLD5000` folder contains all the data required for the experiment:
 
-+ The folders `CSI1` through `CSI4` contain the preprocessed fMRI data for each subject. 
-+ The `stim_lists` folder contains files detailing the stimuli viewed by each subject. 
-+ The `captions_train2014.json` file contains descriptions of the COCO stimuli viewed by the subjects.
+  + The folders `CSI1` through `CSI4` contain the preprocessed fMRI data for each subject. 
+  + The `stim_lists` folder contains files detailing the stimuli viewed by each subject. 
+  + The `captions_train2014.json` file contains descriptions of the COCO stimuli viewed by the subjects.
 
 - The `TFM.ipynb` file is the Jupyter Notebook for the experiment.
 
