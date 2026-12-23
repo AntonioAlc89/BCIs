@@ -4,7 +4,7 @@ Good morning and welcome to this Master’s Final Project. In this project, we s
 
 1. REPOSITORY MAP
 
-- The `CapDec_Proyecto` folder contains the CapDec model—originally published at https://github.com/davidhuji/capdec—along with its associated pre-trained weights. This folder is divided into two subfolders:
+- The `CapDec_Proyecto` folder contains the CapDec model, originally published at https://github.com/davidhuji/capdec, along with its associated pre-trained weights. This folder is divided into two subfolders:
 
 + `CapDec`: Contains the model itself. 
 + `pesos_capdec`: Contains all the published weights.
